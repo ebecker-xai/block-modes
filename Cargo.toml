@@ -10,7 +10,8 @@ members = [
     "ecb",
     "ige",
     "ofb",
-    "pcbc"
+    "pcbc",
+    "xts",
 ]
 
 [profile.dev]
